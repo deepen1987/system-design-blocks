@@ -31,3 +31,7 @@ The diagrams are drawn as SVG and rendered to PNG with `rsvg-convert` (part of l
 ```
 python3 tools/make_cap_diagram.py
 ```
+
+## License
+
+Code and written content are released under the [MIT License](LICENSE). The diagrams in `images/` were created with Claude under my direction.
