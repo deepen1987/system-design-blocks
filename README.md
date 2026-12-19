@@ -13,6 +13,7 @@ System design is like LEGO. You have all the blocks in a box, but you choose wha
 | 3 | [How Should You Look at Systems?](posts/03-how-to-look-at-systems.md) |
 | 4 | [What Are Sync and Async?](posts/04-sync-and-async.md) |
 | 5 | [Why CAP?](posts/05-why-cap.md) |
+| 6 | [Throughput and Latency](posts/06-throughput-and-latency.md) |
 
 ## Repository layout
 
